@@ -62,7 +62,7 @@
     <table>
       <thead><tr><th>Category</th><th>Data</th></tr></thead>
       <tbody>
-        <tr><td>Identity (online)</td><td>Randomly generated guest player ID; (later, if you link your account) Google Play Games player ID</td></tr>
+        <tr><td>Identity (online)</td><td>Randomly generated guest player ID; (if your account is linked) Google Play Games player ID</td></tr>
         <tr><td>Customer transactions</td><td>In-game progress and cloud save (heroes, mastery, gear, costumes, bestiary, account level); gold, gem and ticket balances and transaction history; in-game mail, season and reward claims; scores, ranks, league group and weekly results, event progress; A/B test group; in-app purchase records (product, order number, one-way hash of the verification token, price, currency, country, status)</td></tr>
         <tr><td>Transaction security</td><td>IP address; anti-cheat flags and suspicion score; device check counts (signs of a rooted/modified system, emulator, debugger, installation outside the Play Store); (where enabled) Google Play Integrity verdict; run verification records; app version; last sign-in time; days on which the Game was opened</td></tr>
         <tr><td>Marketing</td><td>Ad events (ad placement, ad unit, network, reward and verification status, revenue); IP address, approximate location, device information and ad interactions processed by Google AdMob; advertising ID if you have given consent</td></tr>
@@ -102,7 +102,7 @@
       <thead><tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr></thead>
       <tbody>
         <tr><td>Supabase Inc. (server, database and server functions; data processor)</td><td>Game account, progress, cloud save, run verification, support and bug report records</td><td>Data in Germany (EU); company in the USA</td></tr>
-        <tr><td>Google LLC and Google Ireland Ltd. (Google Play services, Play Billing, AdMob, Firebase, Play Integrity, Play Games, Gmail)</td><td>Support emails, purchase verification, ads, analytics, crash reports, device integrity, (later) account linking</td><td>Abroad, including the EU and the USA</td></tr>
+        <tr><td>Google LLC and Google Ireland Ltd. (Google Play services, Play Billing, AdMob, Firebase, Play Integrity, Play Games, Gmail)</td><td>Support emails, purchase verification, ads, analytics, crash reports, device integrity, account linking</td><td>Abroad, including the EU and the USA</td></tr>
         <tr><td>GitHub, Inc. (Microsoft)</td><td>Hosting these web pages (GitHub Pages); visitors' IP addresses are logged</td><td>Global network, including the USA</td></tr>
         <tr><td>Anthropic PBC</td><td>While fixing bugs, reviewing bug report content, with the player ID and support ID removed, in a development tool</td><td>USA</td></tr>
         <tr><td>Telegram</td><td>Operational alerts to the Developer; only a shortened player ID</td><td>Abroad</td></tr>
@@ -117,7 +117,7 @@
         KVKK Art. 9(4). The contract is notified to the Authority within 5 business days of signature.</li>
       <li><strong>Transfer to Google services:</strong> Google does not sign a standard contract for Türkiye. This transfer is made under KVKK Art. 9(6):
         <ul>
-          <li>for purchase verification, device integrity, showing the rewarded ad you tapped to watch and (later) account linking at your request: because it is
+          <li>for purchase verification, device integrity, showing the rewarded ad you tapped to watch and account linking at your request: because it is
             <strong>necessary for the performance of a contract</strong> (Art. 9(6)(b));</li>
           <li>for analytics, crash reports and ad personalisation: your <strong>explicit consent</strong>, given after being informed of the possible risks (Art. 9(6)(a)).</li>
         </ul>
@@ -149,7 +149,7 @@
         <tr><td>Bug reports</td><td>180 days from sending</td></tr>
         <tr><td>Support correspondence</td><td>2 years from the closing of the request (or from its last message)</td></tr>
         <tr><td>Server copies of operational alerts sent to the Developer</td><td>30 days from sending</td></tr>
-        <tr><td>Account, progress, cloud save, balances, transaction history, mail and season claims, cheat flags, suspicion score, league entry and weekly results, event progress, A/B test group, (later) account link</td><td>Until the account is deleted</td></tr>
+        <tr><td>Account, progress, cloud save, balances, transaction history, mail and season claims, cheat flags, suspicion score, league entry and weekly results, event progress, A/B test group, account link</td><td>Until the account is deleted</td></tr>
         <tr><td>Purchase records</td><td>While the account exists (proof of purchased products); when the account is deleted the player ID is removed and the record is deleted 10 years after the purchase date</td></tr>
         <tr><td>Guest accounts that never finished a run and have not been used for 30 days</td><td>Deleted automatically</td></tr>
         <tr><td>IP addresses in server logs</td><td>Up to 7 days</td></tr>
@@ -210,7 +210,7 @@
     <table>
       <thead><tr><th>Kategori</th><th>Veriler</th></tr></thead>
       <tbody>
-        <tr><td>Kimlik (çevrim içi)</td><td>Rastgele üretilen misafir oyuncu kimliği; (ileride, hesabınızı bağlarsanız) Google Play Oyunlar oyuncu kimliği</td></tr>
+        <tr><td>Kimlik (çevrim içi)</td><td>Rastgele üretilen misafir oyuncu kimliği; (hesabınız bağlanırsa) Google Play Oyunlar oyuncu kimliği</td></tr>
         <tr><td>Müşteri işlem</td><td>Oyun içi ilerleme ve bulut kaydı (kahramanlar, ustalık, ekipman, kostümler, canavar ansiklopedisi, hesap seviyesi); altın, elmas ve bilet bakiyeleri ve hareket geçmişi; oyun içi posta, sezon ve ödül alımları; skorlar, sıralar, lig grubu ve hafta sonuçları, etkinlik ilerlemesi; A/B test grubu; uygulama içi satın alma kayıtları (ürün, sipariş numarası, doğrulama jetonunun tek yönlü özeti, fiyat, para birimi, ülke, durum)</td></tr>
         <tr><td>İşlem güvenliği</td><td>IP adresi; hile önleme işaretleri ve şüphe puanı; cihaz kontrolü sayıları (root/değiştirilmiş sistem, emülatör, hata ayıklayıcı, Play Store dışı kurulum belirtisi); (etkinse) Google Play Integrity sonucu; koşu doğrulama kayıtları; uygulama sürümü; son giriş zamanı; oyunun açıldığı günler</td></tr>
         <tr><td>Pazarlama</td><td>Reklam olayları (reklamın yeri, reklam birimi, ağ, ödül ve doğrulama durumu, gelir); Google AdMob'un işlediği IP adresi, yaklaşık konum, cihaz bilgisi ve reklam etkileşimi; rıza verdiyseniz reklam kimliği</td></tr>
@@ -250,7 +250,7 @@
       <thead><tr><th>Alıcı</th><th>Amaç</th><th>Yer</th></tr></thead>
       <tbody>
         <tr><td>Supabase Inc. (sunucu, veritabanı ve sunucu işlevleri; veri işleyen)</td><td>Oyun hesabı, ilerleme, bulut kaydı, koşu doğrulama, destek ve hata bildirimi kayıtları</td><td>Veri Almanya'da (AB); şirket ABD'de</td></tr>
-        <tr><td>Google LLC ve Google Ireland Ltd. (Google Play hizmetleri, Play Faturalandırma, AdMob, Firebase, Play Integrity, Play Oyunlar, Gmail)</td><td>Destek e-postaları, satın alma doğrulama, reklam, analiz, çökme raporu, cihaz bütünlüğü, (ileride) hesap bağlama</td><td>AB ve ABD dahil yurt dışı</td></tr>
+        <tr><td>Google LLC ve Google Ireland Ltd. (Google Play hizmetleri, Play Faturalandırma, AdMob, Firebase, Play Integrity, Play Oyunlar, Gmail)</td><td>Destek e-postaları, satın alma doğrulama, reklam, analiz, çökme raporu, cihaz bütünlüğü, hesap bağlama</td><td>AB ve ABD dahil yurt dışı</td></tr>
         <tr><td>GitHub, Inc. (Microsoft)</td><td>Bu internet sayfalarının barındırılması (GitHub Pages); ziyaretçilerin IP adresi kayda geçer</td><td>ABD dahil küresel ağ</td></tr>
         <tr><td>Anthropic PBC</td><td>Hataların giderilmesi sırasında, oyuncu kimliği ve destek kimliği çıkarılmış hata bildirimi içeriğinin geliştirme aracında incelenmesi</td><td>ABD</td></tr>
         <tr><td>Telegram</td><td>Geliştiriciye giden işletim uyarıları; yalnızca kısaltılmış oyuncu kimliği</td><td>Yurt dışı</td></tr>
@@ -265,7 +265,7 @@
         imzalanarak yapılır. Sözleşme, imzadan itibaren 5 iş günü içinde Kurum'a bildirilir.</li>
       <li><strong>Google hizmetlerine aktarım:</strong> Google, Türkiye için standart sözleşme imzalamamaktadır. Bu aktarım KVKK m.9/6 kapsamında yapılır:
         <ul>
-          <li>satın alma doğrulama, cihaz bütünlüğü, izlemek için dokunduğunuz ödüllü reklamın gösterilmesi ve (ileride) sizin istediğiniz hesap bağlama için:
+          <li>satın alma doğrulama, cihaz bütünlüğü, izlemek için dokunduğunuz ödüllü reklamın gösterilmesi ve sizin istediğiniz hesap bağlama için:
             <strong>sözleşmenin ifası için zorunlu olması</strong> (m.9/6-b);</li>
           <li>analiz, çökme raporu ve reklamların kişiselleştirilmesi için: olası riskler hakkında bilgilendirildikten sonra verdiğiniz <strong>açık rıza</strong> (m.9/6-a).</li>
         </ul>
@@ -296,7 +296,7 @@
         <tr><td>Hata bildirimleri</td><td>Gönderilmesinden itibaren 180 gün</td></tr>
         <tr><td>Destek yazışmaları</td><td>Talebin kapanmasından (ya da son mesajdan) itibaren 2 yıl</td></tr>
         <tr><td>Geliştiriciye giden işletim uyarılarının sunucudaki kopyası</td><td>Gönderilmesinden itibaren 30 gün</td></tr>
-        <tr><td>Hesap, ilerleme, bulut kaydı, bakiyeler, hareket geçmişi, posta ve sezon alımları, hile işaretleri, şüphe puanı, lig kaydı ve hafta sonuçları, etkinlik ilerlemesi, A/B test grubu, (ileride) hesap bağlantısı</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Hesap, ilerleme, bulut kaydı, bakiyeler, hareket geçmişi, posta ve sezon alımları, hile işaretleri, şüphe puanı, lig kaydı ve hafta sonuçları, etkinlik ilerlemesi, A/B test grubu, hesap bağlantısı</td><td>Hesap silinene kadar</td></tr>
         <tr><td>Satın alma kayıtları</td><td>Hesap durdukça (satın alınan ürünlerin kanıtı); hesap silinince oyuncu kimliği çıkarılır ve kayıt satın alma tarihinden itibaren 10 yıl sonra silinir</td></tr>
         <tr><td>Hiç koşu bitirmemiş ve 30 gündür kullanılmayan misafir hesap</td><td>Otomatik silinir</td></tr>
         <tr><td>Sunucu günlüklerindeki IP adresleri</td><td>En çok 7 gün</td></tr>
